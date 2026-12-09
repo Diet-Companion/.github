@@ -1,9 +1,11 @@
 # Diet-Companion
 
-One person runs a product with a team of AI agents covering the analyst, architect, developer, test engineer and reviewer roles. **Every line of code here was written by AI agents, none by the human.** That covers the product, its tests, the agent harness and the eval pipeline. Most of the product's requirements, designs, code and tests come from the staff agents below. The harness, workflows and eval tooling, and the commits that applied the agents' early drafts, came from Claude Code sessions that orchestrate them. The human makes every decision and every merge. An agent gains autonomy only when evals show it has earned it.
+One person runs a product with a team of AI agents covering the analyst, architect, developer, test engineer and reviewer roles. **The human designed the agents, their guardrails and the evaluation method, and makes every decision and merge; the agents wrote the code.** That covers the product, its tests, the agent harness and the eval pipeline. Most of the product's requirements, designs, code and tests come from the staff agents below. The harness, workflows and eval tooling, and the commits that applied the agents' early drafts, came from Claude Code sessions that orchestrate them. An agent gains autonomy only when evals show it has earned it.
 
 - **[staff](https://github.com/Diet-Companion/staff):** the agents, packaged as Claude Code plugins, with the harness that validates their output and the evaluation pipeline. See **[EVALS.md](https://github.com/Diet-Companion/staff/blob/main/EVALS.md)** for the method and results.
-- **[diet-companion](https://github.com/Diet-Companion/diet-companion):** the product the agents build, a diet journal that turns dishes into a quick prefill of weighed products. Its requirements, architecture decisions, code and tests are drafted by the agents and accepted by the human.
+- **[diet-companion](https://github.com/Diet-Companion/diet-companion):** the product the agents build, a nutrition planner: plan the day's meals, log them against daily targets, and plan the week's shopping. Its requirements, architecture decisions, code and tests are drafted by the agents and accepted by the human.
+
+**Results so far:** the Developer agent was promoted to opening pull requests after passing its hidden promotion set twice in a row. On its 20-task eval set with hidden acceptance tests it built 100% of acceptance criteria and caught 75% of planted spec defects instead of coding around them, at about $0.40 per task. 40 of its pull requests are merged into the product. Full results in [EVALS.md](https://github.com/Diet-Companion/staff/blob/main/EVALS.md).
 
 ## How work flows
 
