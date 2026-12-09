@@ -38,3 +38,7 @@ flowchart LR
 ```
 
 Task sets live in a private repo. The person who tunes the prompts never sees what the agents are graded on, and only aggregate results are published.
+
+## About
+
+Built and run by **Heorhii Kurtanidze** ([LinkedIn](https://www.linkedin.com/in/georgekurtanidze/)): the delivery strategy, the agent team and its evaluation method, and every product decision and merge.
